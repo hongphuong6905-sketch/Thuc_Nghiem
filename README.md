@@ -1,19 +1,51 @@
-This directory includes a few sample datasets to get you started.
+PHÂN LOẠI VĂN BẢN KHOA HỌC THEO CÁC CHUYÊN NGÀNH CON THUỘC LĨNH VỰC KHOA HỌC MÁY TÍNH
 
-*   `california_housing_data*.csv` is California housing data from the 1990 US
-    Census; more information is available at:
-    https://docs.google.com/document/d/e/2PACX-1vRhYtsvc5eOR2FWNCwaBiKL6suIOrxJig8LcSBbmCbyYsayia_DvPOOBlXZ4CAlQ5nlDD8kTaIDRwrN/pub
+1. Giới thiệu
 
-*   `mnist_*.csv` is a small sample of the
-    [MNIST database](https://en.wikipedia.org/wiki/MNIST_database), which is
-    described at: http://yann.lecun.com/exdb/mnist/
+Đề tài nghiên cứu ứng dụng các thuật toán học máy vào bài toán phân loại văn bản khoa học theo các chuyên ngành con thuộc lĩnh vực Khoa học máy tính.
 
-*   `anscombe.json` contains a copy of
-    [Anscombe's quartet](https://en.wikipedia.org/wiki/Anscombe%27s_quartet); it
-    was originally described in
+2. Dữ liệu thực nghiệm
 
-    Anscombe, F. J. (1973). 'Graphs in Statistical Analysis'. American
-    Statistician. 27 (1): 17-21. JSTOR 2682899.
+Tổng số bản ghi sau tiền xử lý: 199.770.
 
-    and our copy was prepared by the
-    [vega_datasets library](https://github.com/altair-viz/vega_datasets/blob/4f67bdaad10f45e3549984e17e1b3088c731503d/vega_datasets/_data/anscombe.json).
+Số lượng nhãn phân loại: 40.
+
+Nhãn mục tiêu: primary_category.
+
+Văn bản đầu vào: title và abstract.
+
+3. Phương pháp thực nghiệm
+
+Sử dụng TF-IDF để trích xuất đặc trưng văn bản và tiến hành huấn luyện, đánh giá 4 mô hình:
+
+Multinomial Naive Bayes.
+
+Logistic Regression.
+
+Linear Support Vector Machine.
+
+Random Forest.
+
+4. Cấu trúc thư mục
+
+code/: Mã nguồn thực nghiệm Google Colab.
+
+data/: Thông tin và hướng dẫn truy cập dữ liệu.
+
+results/: Kết quả thực nghiệm và biểu đồ.
+
+requirements.txt: Các thư viện cần thiết.
+
+5. Công nghệ sử dụng
+
+Python
+
+Google Colab
+
+Pandas, NumPy
+
+Scikit-learn
+
+Matplotlib, Seaborn
+
+TF-IDF
